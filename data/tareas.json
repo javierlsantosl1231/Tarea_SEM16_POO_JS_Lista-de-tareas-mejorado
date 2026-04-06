@@ -1,0 +1,42 @@
+[
+    {
+        "descripcion": "DESPERTAR",
+        "completada": true
+    },
+    {
+        "descripcion": "HACER DEPORTE",
+        "completada": true
+    },
+    {
+        "descripcion": "DUCHARSE",
+        "completada": true
+    },
+    {
+        "descripcion": "DESAYUNAR",
+        "completada": false
+    },
+    {
+        "descripcion": "IR AL TRABAJO",
+        "completada": false
+    },
+    {
+        "descripcion": "ALMORZAR",
+        "completada": false
+    },
+    {
+        "descripcion": "SALIR DEL TRABAJO",
+        "completada": false
+    },
+    {
+        "descripcion": "RETORNAR A CASA",
+        "completada": false
+    },
+    {
+        "descripcion": "MERENDAR",
+        "completada": false
+    },
+    {
+        "descripcion": "DORMIR",
+        "completada": false
+    }
+]
